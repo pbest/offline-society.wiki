@@ -1,3 +1,8 @@
+How it Looks:
+
+![](https://github.com/pbest/offline-society/blob/master/dist/built/screenshots/08-dropdown.png?raw=true)
+
+
 Just HTML:
 ```
 <div class="drop-target drop-fancyText">
